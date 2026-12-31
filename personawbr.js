@@ -79,7 +79,22 @@ const personawbr = [
  {"host":"indianotaku.nekoweb.org","username":"Indian Otaku"},
  {"host":"bathyalsphere.neocities.org","username":"Bee"},
  {"host":"rhearipley.neocities.org","username":"anna"},
- {"host":"mikaiah.fyi","username":"mikaiah"}
+ {"host":"mikaiah.fyi","username":"mikaiah"},
+ {"host":"clutterbox.neocities.org","username":"ClutterBox"},
+ {"host":"mossyaltar.neocities.org","username":"ansha"},
+ {"host":"stoutsytail.blogspot.com","username":"stout"},
+ {"host":"arcanum.nekoweb.org/","username":"Arcana"},
+ {"host":"kanandraw.neocities.org","username":"Kanan"},
+ {"host":"qyenmeo.nekoweb.org","username":"ash"},
+ {"host":"rustamlsk.neocities.org/metro/en/metro","username":"Lost Son of Krypton"},
+ {"host":"van-et.neocities.org/home","username":"E/Van"},
+ {"host":"T-T.moe","username":"Nev"},
+ {"host":"bladeoftruths.neocities.org","username":"fuzzyren"},
+ {"host":"241.neocities.org/","username":"Kelly"},
+ {"host":"torcleaver.nekoweb.org","username":"roxy"},
+ {"host":"h0tkocoa.neocities.org","username":"H0tKocoa"},
+ {"host":"majormai.neocities.org","username":"major mai"},
+ {"host":"echovhyn.neocities.org","username":"Vhyn"}
 ];
 
 export default personawbr;
